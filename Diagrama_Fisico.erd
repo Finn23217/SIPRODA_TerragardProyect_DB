@@ -1,0 +1,1602 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dineug/erd-editor/main/json-schema/schema.json",
+  "version": "3.0.0",
+  "settings": {
+    "originX": 0,
+    "originY": 0,
+    "zoomLevel": 1,
+    "show": 422,
+    "database": 32,
+    "databaseName": "DefensoresIncidentesDB",
+    "canvasType": "ERD",
+    "language": 1,
+    "tableNameCase": 4,
+    "columnNameCase": 2,
+    "bracketType": 1,
+    "relationshipDataTypeSync": true,
+    "columnOrder": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "maxWidthComment": -1,
+    "lockSettings": 61
+  },
+  "doc": {
+    "tableIds": [
+      "tbl_dpto",
+      "tbl_prov",
+      "tbl_dist",
+      "tbl_dir",
+      "tbl_org",
+      "tbl_rol",
+      "tbl_inst",
+      "tbl_usr",
+      "tbl_aud",
+      "tbl_def",
+      "tbl_inc",
+      "tbl_evi",
+      "tbl_agr",
+      "tbl_inc_agr",
+      "tbl_eva",
+      "tbl_med",
+      "tbl_bit",
+      "03h36h8v9n68f7hyyhfi4ur1o",
+      "03h36j9ij1e75bda2ifp2k2x3",
+      "03h36l7x7l1gvogzv669qu6je",
+      "03h3jm0me96ouirryhw9asc1n",
+      "03h3jmh11b46k3hflr8173014",
+      "03h3jvx1k3633wmicsijp9nx8"
+    ],
+    "relationshipIds": [
+      "rel_dpto_prov",
+      "rel_prov_dist",
+      "rel_dist_dir",
+      "rel_dir_inc",
+      "rel_org_def",
+      "rel_def_inc",
+      "rel_def_eva",
+      "rel_def_med",
+      "rel_rol_usr",
+      "rel_inst_usr",
+      "rel_usr_aud",
+      "rel_usr_eva",
+      "rel_inst_med",
+      "rel_inc_evi",
+      "rel_inc_ia",
+      "rel_agr_ia",
+      "rel_med_bit",
+      "rel_usr_bit",
+      "03h36hmxabwaegsy67y1c2zxx",
+      "03h36jmmq379l834z8wzfevom",
+      "03h36jruza9giy5m5c85rx67n",
+      "03h36ln6vokru741c7wcooe5r",
+      "03h36lpxcfkozqukp76kz5480",
+      "03h3jm4cchqvp9cp79jx8mmta",
+      "03h3jml84pw4vm63erhc0m0xf",
+      "03h3jwh0nrak5j8dycr1xvxos",
+      "03h3jy9r9s08l45q7aicms5jk"
+    ]
+  },
+  "collections": {
+    "tableEntities": {
+      "03h36h8v9n68f7hyyhfi4ur1o": {
+        "id": "03h36h8v9n68f7hyyhfi4ur1o",
+        "name": "CatalogoCanalAtencion",
+        "columnIds": [
+          "03h36hczits9kcj6fyjg9vmg6",
+          "03h36hfqzqbyds7he5ld8wdag",
+          "03h36hhrb07wccqpc9sbxalo7"
+        ],
+        "ui": {
+          "x": 1736.448,
+          "y": 2077.1912
+        }
+      },
+      "03h36j9ij1e75bda2ifp2k2x3": {
+        "id": "03h36j9ij1e75bda2ifp2k2x3",
+        "name": "NotificacionAlerta",
+        "columnIds": [
+          "03h36ja7iqumrwlk7zn6y8dmv",
+          "03h36jbsbxl8hdkiktralbkhf",
+          "03h36jeog8kiwvxvx4f7v7hks",
+          "03h36jfve4pnjk5zduufjtnqi",
+          "03h36jmmq379l834z8ud1monz",
+          "03h36jruza9giy5m5c5lug053"
+        ],
+        "ui": {
+          "x": 183.5224,
+          "y": 1067.253
+        }
+      },
+      "03h36l7x7l1gvogzv669qu6je": {
+        "id": "03h36l7x7l1gvogzv669qu6je",
+        "name": "SincronizacionOffline",
+        "columnIds": [
+          "03h36l8iybo9eznb3c87huaeh",
+          "03h36ld1nroxt807xpswcsrhq",
+          "03h36lfn9dlog5d1tj757icw1",
+          "03h36lie8d30nmizo2shs3ri0",
+          "03h36ln6vj34r7f2aj3h6md8k",
+          "03h36lpxcfkozqukp74qfzm1a"
+        ],
+        "ui": {
+          "x": -632.2068,
+          "y": 1752.3621
+        }
+      },
+      "03h3jm0me96ouirryhw9asc1n": {
+        "id": "03h3jm0me96ouirryhw9asc1n",
+        "name": "Estado",
+        "columnIds": [
+          "03h3jm199907pqr417b0p0let",
+          "03h3jm27tguyjh37d5z31j24d"
+        ],
+        "ui": {
+          "x": -707.4072,
+          "y": 1598.5523
+        }
+      },
+      "03h3jmh11b46k3hflr8173014": {
+        "id": "03h3jmh11b46k3hflr8173014",
+        "name": "Tipo_Documento",
+        "columnIds": [
+          "03h3jmhon6t2zu5gq3bm1c5hk",
+          "03h3jmixphq568xpd00lu1zjg"
+        ],
+        "ui": {
+          "x": -216.2058,
+          "y": 2018.3881
+        }
+      },
+      "03h3jvx1k3633wmicsijp9nx8": {
+        "id": "03h3jvx1k3633wmicsijp9nx8",
+        "name": "Cuenca_Sector",
+        "columnIds": [
+          "03h3jvxoh7paavcnq390g1lts",
+          "03h3jw6qzw63pkz2zngudg2ii",
+          "03h3jwh0nlsr3tjm4aa9hiojl"
+        ],
+        "ui": {
+          "x": 1101.6904,
+          "y": 1397.627
+        }
+      },
+      "tbl_agr": {
+        "id": "tbl_agr",
+        "name": "Agresor",
+        "columnIds": [
+          "c_agr_id",
+          "c_agr_nom",
+          "c_agr_act"
+        ],
+        "ui": {
+          "x": 790.978,
+          "y": 2121.1577
+        }
+      },
+      "tbl_aud": {
+        "id": "tbl_aud",
+        "name": "Auditoria",
+        "columnIds": [
+          "c_aud_id",
+          "c_aud_usr_id",
+          "c_aud_ent",
+          "c_aud_acc",
+          "c_aud_fec",
+          "c_aud_det"
+        ],
+        "ui": {
+          "x": -629.7519,
+          "y": 1316.5172
+        }
+      },
+      "tbl_bit": {
+        "id": "tbl_bit",
+        "name": "Bitacora",
+        "columnIds": [
+          "c_bit_id",
+          "c_bit_med_id",
+          "c_bit_usr_id",
+          "c_bit_fec",
+          "c_bit_obs",
+          "c_bit_eje"
+        ],
+        "ui": {
+          "x": 392.6718,
+          "y": 1387.7836
+        }
+      },
+      "tbl_def": {
+        "id": "tbl_def",
+        "name": "Defensor",
+        "columnIds": [
+          "c_def_id",
+          "c_def_org_id",
+          "c_def_nom",
+          "c_def_pat",
+          "c_def_mat",
+          "c_def_dni",
+          "c_def_len",
+          "03h3jml84pw4vm63erezkx6ie"
+        ],
+        "ui": {
+          "x": 391.7735,
+          "y": 1921.4323
+        }
+      },
+      "tbl_dir": {
+        "id": "tbl_dir",
+        "name": "Ubicacion",
+        "columnIds": [
+          "c_dir_id",
+          "c_dir_dist_id",
+          "c_dir_lat",
+          "c_dir_lng",
+          "c_dir_comu"
+        ],
+        "ui": {
+          "x": 1542.9686,
+          "y": 1560.76
+        }
+      },
+      "tbl_dist": {
+        "id": "tbl_dist",
+        "name": "Distrito",
+        "columnIds": [
+          "c_dist_id",
+          "c_dist_prov_id",
+          "c_dist_nom"
+        ],
+        "ui": {
+          "x": 2116.2838,
+          "y": 1656.9445
+        }
+      },
+      "tbl_dpto": {
+        "id": "tbl_dpto",
+        "name": "Departamento",
+        "columnIds": [
+          "c_dpto_id",
+          "c_dpto_nom"
+        ],
+        "ui": {
+          "x": 1523.9814,
+          "y": 1305.0679
+        }
+      },
+      "tbl_eva": {
+        "id": "tbl_eva",
+        "name": "EvaluacionRiesgo",
+        "columnIds": [
+          "c_eva_id",
+          "c_eva_def_id",
+          "c_eva_usr_id",
+          "c_eva_niv",
+          "c_eva_fec_eva",
+          "c_eva_fec_inm"
+        ],
+        "ui": {
+          "x": 104.1092,
+          "y": 1688.3286
+        }
+      },
+      "tbl_evi": {
+        "id": "tbl_evi",
+        "name": "Evidencia",
+        "columnIds": [
+          "c_evi_id",
+          "eRYFDmskYO-T0z3G7rMyZ",
+          "c_evi_inc_id",
+          "c_evi_tip",
+          "c_evi_fec"
+        ],
+        "ui": {
+          "x": 1740.4349,
+          "y": 1812.4779
+        }
+      },
+      "tbl_inc": {
+        "id": "tbl_inc",
+        "name": "Incidente",
+        "columnIds": [
+          "c_inc_id",
+          "c_inc_dir_id",
+          "c_inc_def_id",
+          "03h36hmxabwaegsy67w6avxi1",
+          "c_inc_fec_inc",
+          "c_inc_des"
+        ],
+        "ui": {
+          "x": 1244.2113,
+          "y": 1796.688
+        }
+      },
+      "tbl_inc_agr": {
+        "id": "tbl_inc_agr",
+        "name": "IncidenteAgresor",
+        "columnIds": [
+          "c_ia_inc_id",
+          "c_ia_agr_id"
+        ],
+        "ui": {
+          "x": 1241.2876,
+          "y": 2065.525
+        }
+      },
+      "tbl_inst": {
+        "id": "tbl_inst",
+        "name": "Institucion",
+        "columnIds": [
+          "c_inst_id",
+          "c_inst_nom",
+          "c_inst_jur"
+        ],
+        "ui": {
+          "x": 256.4309,
+          "y": 1254.0182
+        }
+      },
+      "tbl_med": {
+        "id": "tbl_med",
+        "name": "MedidaProteccion",
+        "columnIds": [
+          "c_med_id",
+          "c_med_def_id",
+          "c_med_inst_id",
+          "c_med_tip",
+          "c_med_est",
+          "c_med_fec_ini",
+          "c_med_fec_ven"
+        ],
+        "ui": {
+          "x": 721.4263,
+          "y": 1053.5279
+        }
+      },
+      "tbl_org": {
+        "id": "tbl_org",
+        "name": "Organizacion",
+        "columnIds": [
+          "c_org_id",
+          "c_org_tipo",
+          "03h3jy9r9s08l45q7afogur87"
+        ],
+        "ui": {
+          "x": 1028.3548,
+          "y": 1628.5427
+        }
+      },
+      "tbl_prov": {
+        "id": "tbl_prov",
+        "name": "Provincia",
+        "columnIds": [
+          "c_prov_id",
+          "c_prov_dpto_id",
+          "c_prov_nom"
+        ],
+        "ui": {
+          "x": 2041.3393,
+          "y": 1380.0987
+        }
+      },
+      "tbl_rol": {
+        "id": "tbl_rol",
+        "name": "Rol",
+        "columnIds": [
+          "c_rol_id",
+          "c_rol_nom",
+          "c_rol_desc"
+        ],
+        "ui": {
+          "x": -332.1529,
+          "y": 1078.2202
+        }
+      },
+      "tbl_usr": {
+        "id": "tbl_usr",
+        "name": "Usuario",
+        "columnIds": [
+          "c_usr_id",
+          "c_usr_inst_id",
+          "c_usr_rol_id",
+          "c_usr_cor",
+          "c_usr_pas",
+          "03h3jm4cchqvp9cp79ijix6ah"
+        ],
+        "ui": {
+          "x": -157.9182,
+          "y": 1484.534
+        }
+      }
+    },
+    "tableColumnEntities": {
+      "03h36hczits9kcj6fyjg9vmg6": {
+        "id": "03h36hczits9kcj6fyjg9vmg6",
+        "tableId": "03h36h8v9n68f7hyyhfi4ur1o",
+        "name": "id_Canal",
+        "dataType": "INT",
+        "options": 10
+      },
+      "03h36hfqzqbyds7he5ld8wdag": {
+        "id": "03h36hfqzqbyds7he5ld8wdag",
+        "tableId": "03h36h8v9n68f7hyyhfi4ur1o",
+        "name": "Nombre_Canal",
+        "dataType": "NVARCHAR(100)",
+        "options": 8
+      },
+      "03h36hhrb07wccqpc9sbxalo7": {
+        "id": "03h36hhrb07wccqpc9sbxalo7",
+        "tableId": "03h36h8v9n68f7hyyhfi4ur1o",
+        "name": "Descripcion",
+        "dataType": "NVARCHAR(250)",
+        "options": 8
+      },
+      "03h36ja7iqumrwlk7zn6y8dmv": {
+        "id": "03h36ja7iqumrwlk7zn6y8dmv",
+        "tableId": "03h36j9ij1e75bda2ifp2k2x3",
+        "name": "id_Notificacion",
+        "dataType": "INT",
+        "options": 10
+      },
+      "03h36jbsbxl8hdkiktralbkhf": {
+        "id": "03h36jbsbxl8hdkiktralbkhf",
+        "tableId": "03h36j9ij1e75bda2ifp2k2x3",
+        "name": "Tipo_Alerta",
+        "dataType": "NVARCHAR(100)",
+        "options": 8
+      },
+      "03h36jeog8kiwvxvx4f7v7hks": {
+        "id": "03h36jeog8kiwvxvx4f7v7hks",
+        "tableId": "03h36j9ij1e75bda2ifp2k2x3",
+        "name": "Fecha_Envio",
+        "dataType": "DATETIME2(0)",
+        "options": 8
+      },
+      "03h36jfve4pnjk5zduufjtnqi": {
+        "id": "03h36jfve4pnjk5zduufjtnqi",
+        "tableId": "03h36j9ij1e75bda2ifp2k2x3",
+        "name": "Estado_Envio",
+        "dataType": "VARCHAR(2)",
+        "options": 8
+      },
+      "03h36jmmq379l834z8ud1monz": {
+        "id": "03h36jmmq379l834z8ud1monz",
+        "tableId": "03h36j9ij1e75bda2ifp2k2x3",
+        "name": "Id_Medida",
+        "dataType": "INT",
+        "options": 8
+      },
+      "03h36jruza9giy5m5c5lug053": {
+        "id": "03h36jruza9giy5m5c5lug053",
+        "tableId": "03h36j9ij1e75bda2ifp2k2x3",
+        "name": "Id_Usuario",
+        "dataType": "INT",
+        "options": 8
+      },
+      "03h36l8iybo9eznb3c87huaeh": {
+        "id": "03h36l8iybo9eznb3c87huaeh",
+        "tableId": "03h36l7x7l1gvogzv669qu6je",
+        "name": "id_Sincronizacion",
+        "dataType": "INT",
+        "options": 10
+      },
+      "03h36ld1nroxt807xpswcsrhq": {
+        "id": "03h36ld1nroxt807xpswcsrhq",
+        "tableId": "03h36l7x7l1gvogzv669qu6je",
+        "name": "Payload_Json",
+        "dataType": "NVARCHAR(MAX)",
+        "options": 8
+      },
+      "03h36lfn9dlog5d1tj757icw1": {
+        "id": "03h36lfn9dlog5d1tj757icw1",
+        "tableId": "03h36l7x7l1gvogzv669qu6je",
+        "name": "Estado_Sincronizacion",
+        "dataType": "VARCHAR(50)",
+        "options": 8
+      },
+      "03h36lie8d30nmizo2shs3ri0": {
+        "id": "03h36lie8d30nmizo2shs3ri0",
+        "tableId": "03h36l7x7l1gvogzv669qu6je",
+        "name": "Fecha_Intento",
+        "dataType": "DATETIME2(0)",
+        "options": 8
+      },
+      "03h36ln6vj34r7f2aj3h6md8k": {
+        "id": "03h36ln6vj34r7f2aj3h6md8k",
+        "tableId": "03h36l7x7l1gvogzv669qu6je",
+        "name": "Id_Defensor",
+        "dataType": "INT",
+        "options": 8
+      },
+      "03h36lpxcfkozqukp74qfzm1a": {
+        "id": "03h36lpxcfkozqukp74qfzm1a",
+        "tableId": "03h36l7x7l1gvogzv669qu6je",
+        "name": "Id_Usuario",
+        "dataType": "INT",
+        "options": 8
+      },
+      "03h3jm199907pqr417b0p0let": {
+        "id": "03h3jm199907pqr417b0p0let",
+        "tableId": "03h3jm0me96ouirryhw9asc1n",
+        "name": "ID_Estado",
+        "dataType": "INT",
+        "options": 10
+      },
+      "03h3jm27tguyjh37d5z31j24d": {
+        "id": "03h3jm27tguyjh37d5z31j24d",
+        "tableId": "03h3jm0me96ouirryhw9asc1n",
+        "name": "Estado",
+        "dataType": "NVARCHAR(50)",
+        "options": 8
+      },
+      "03h3jmhon6t2zu5gq3bm1c5hk": {
+        "id": "03h3jmhon6t2zu5gq3bm1c5hk",
+        "tableId": "03h3jmh11b46k3hflr8173014",
+        "name": "ID_Tip_Doc",
+        "dataType": "INT",
+        "options": 10
+      },
+      "03h3jmixphq568xpd00lu1zjg": {
+        "id": "03h3jmixphq568xpd00lu1zjg",
+        "tableId": "03h3jmh11b46k3hflr8173014",
+        "name": "Tipo_Documento",
+        "dataType": "NVARCHAR(50)",
+        "options": 8
+      },
+      "03h3jvxoh7paavcnq390g1lts": {
+        "id": "03h3jvxoh7paavcnq390g1lts",
+        "tableId": "03h3jvx1k3633wmicsijp9nx8",
+        "name": "ID_Cnca_Sctor",
+        "dataType": "INT",
+        "options": 10
+      },
+      "03h3jw6qzw63pkz2zngudg2ii": {
+        "id": "03h3jw6qzw63pkz2zngudg2ii",
+        "tableId": "03h3jvx1k3633wmicsijp9nx8",
+        "name": "Cuenca_Sector",
+        "dataType": "NVARCHAR(150)",
+        "options": 8
+      },
+      "03h3jwh0nlsr3tjm4aa9hiojl": {
+        "id": "03h3jwh0nlsr3tjm4aa9hiojl",
+        "tableId": "03h3jvx1k3633wmicsijp9nx8",
+        "name": "Id_Ubicacion",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_agr_act": {
+        "id": "c_agr_act",
+        "tableId": "tbl_agr",
+        "name": "Actividad_Ilegal",
+        "dataType": "NVARCHAR(150)",
+        "options": 12
+      },
+      "c_agr_id": {
+        "id": "c_agr_id",
+        "tableId": "tbl_agr",
+        "name": "Id_Agresor",
+        "dataType": "INT",
+        "options": 11
+      },
+      "c_agr_nom": {
+        "id": "c_agr_nom",
+        "tableId": "tbl_agr",
+        "name": "Nombre_Grupo_Alias",
+        "dataType": "NVARCHAR(150)",
+        "options": 12
+      },
+      "c_aud_acc": {
+        "id": "c_aud_acc",
+        "tableId": "tbl_aud",
+        "name": "Accion_Realizada",
+        "dataType": "NVARCHAR(100)",
+        "options": 12
+      },
+      "c_aud_det": {
+        "id": "c_aud_det",
+        "tableId": "tbl_aud",
+        "name": "Detalles_Cambio",
+        "dataType": "NVARCHAR(1000)",
+        "options": 8
+      },
+      "c_aud_ent": {
+        "id": "c_aud_ent",
+        "tableId": "tbl_aud",
+        "name": "Entidad_Afectada",
+        "dataType": "NVARCHAR(100)",
+        "options": 12
+      },
+      "c_aud_fec": {
+        "id": "c_aud_fec",
+        "tableId": "tbl_aud",
+        "name": "Fecha_Hora",
+        "dataType": "DATETIME2(0)",
+        "options": 12
+      },
+      "c_aud_id": {
+        "id": "c_aud_id",
+        "tableId": "tbl_aud",
+        "name": "Id_Auditoria",
+        "dataType": "INT",
+        "options": 11
+      },
+      "c_aud_usr_id": {
+        "id": "c_aud_usr_id",
+        "tableId": "tbl_aud",
+        "name": "Id_Usuario",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_bit_eje": {
+        "id": "c_bit_eje",
+        "tableId": "tbl_bit",
+        "name": "Ejecutado",
+        "dataType": "VARCHAR(2)",
+        "options": 12
+      },
+      "c_bit_fec": {
+        "id": "c_bit_fec",
+        "tableId": "tbl_bit",
+        "name": "Fecha_Diligencia",
+        "dataType": "DATETIME2(0)",
+        "options": 12
+      },
+      "c_bit_id": {
+        "id": "c_bit_id",
+        "tableId": "tbl_bit",
+        "name": "Id_Bitacora",
+        "dataType": "INT",
+        "options": 11
+      },
+      "c_bit_med_id": {
+        "id": "c_bit_med_id",
+        "tableId": "tbl_bit",
+        "name": "Id_Medida",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_bit_obs": {
+        "id": "c_bit_obs",
+        "tableId": "tbl_bit",
+        "name": "Observaciones",
+        "dataType": "NVARCHAR(1000)",
+        "options": 8
+      },
+      "c_bit_usr_id": {
+        "id": "c_bit_usr_id",
+        "tableId": "tbl_bit",
+        "name": "Id_Usuario",
+        "dataType": "INT",
+        "options": 8
+      },
+      "03h3jml84pw4vm63erezkx6ie": {
+        "id": "03h3jml84pw4vm63erezkx6ie",
+        "tableId": "tbl_def",
+        "name": "ID_Tip_Doc",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_def_dni": {
+        "id": "c_def_dni",
+        "tableId": "tbl_def",
+        "name": "Nro_Documento",
+        "dataType": "VARCHAR(20)",
+        "options": 12
+      },
+      "c_def_id": {
+        "id": "c_def_id",
+        "tableId": "tbl_def",
+        "name": "Id_Defensor",
+        "dataType": "INT",
+        "options": 11
+      },
+      "c_def_len": {
+        "id": "c_def_len",
+        "tableId": "tbl_def",
+        "name": "Lengua_Originaria",
+        "dataType": "NVARCHAR(100)",
+        "options": 8
+      },
+      "c_def_mat": {
+        "id": "c_def_mat",
+        "tableId": "tbl_def",
+        "name": "Ape_Mat",
+        "dataType": "NVARCHAR(100)",
+        "options": 12
+      },
+      "c_def_nom": {
+        "id": "c_def_nom",
+        "tableId": "tbl_def",
+        "name": "Nombre",
+        "dataType": "NVARCHAR(100)",
+        "options": 12
+      },
+      "c_def_org_id": {
+        "id": "c_def_org_id",
+        "tableId": "tbl_def",
+        "name": "Id_Organizacion",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_def_pat": {
+        "id": "c_def_pat",
+        "tableId": "tbl_def",
+        "name": "Ape_Pat",
+        "dataType": "NVARCHAR(100)",
+        "options": 12
+      },
+      "c_dir_comu": {
+        "id": "c_dir_comu",
+        "tableId": "tbl_dir",
+        "name": "Comunidad_Referencia",
+        "dataType": "NVARCHAR(150)",
+        "options": 8
+      },
+      "c_dir_dist_id": {
+        "id": "c_dir_dist_id",
+        "tableId": "tbl_dir",
+        "name": "Id_Distrito",
+        "dataType": "INT",
+        "options": 12
+      },
+      "c_dir_id": {
+        "id": "c_dir_id",
+        "tableId": "tbl_dir",
+        "name": "Id_Ubicacion",
+        "dataType": "INT",
+        "options": 11
+      },
+      "c_dir_lat": {
+        "id": "c_dir_lat",
+        "tableId": "tbl_dir",
+        "name": "Latitud",
+        "dataType": "DECIMAL(10,8)",
+        "options": 12
+      },
+      "c_dir_lng": {
+        "id": "c_dir_lng",
+        "tableId": "tbl_dir",
+        "name": "Longitud",
+        "dataType": "DECIMAL(11,8)",
+        "options": 12
+      },
+      "c_dist_id": {
+        "id": "c_dist_id",
+        "tableId": "tbl_dist",
+        "name": "Id_Distrito",
+        "dataType": "INT",
+        "options": 11
+      },
+      "c_dist_nom": {
+        "id": "c_dist_nom",
+        "tableId": "tbl_dist",
+        "name": "Nombre",
+        "dataType": "NVARCHAR(100)",
+        "options": 12
+      },
+      "c_dist_prov_id": {
+        "id": "c_dist_prov_id",
+        "tableId": "tbl_dist",
+        "name": "Id_Provincia",
+        "dataType": "INT",
+        "options": 12
+      },
+      "c_dpto_id": {
+        "id": "c_dpto_id",
+        "tableId": "tbl_dpto",
+        "name": "Id_Departamento",
+        "dataType": "INT",
+        "options": 11
+      },
+      "c_dpto_nom": {
+        "id": "c_dpto_nom",
+        "tableId": "tbl_dpto",
+        "name": "Nombre",
+        "dataType": "NVARCHAR(100)",
+        "options": 12
+      },
+      "c_eva_def_id": {
+        "id": "c_eva_def_id",
+        "tableId": "tbl_eva",
+        "name": "Id_Defensor",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_eva_fec_eva": {
+        "id": "c_eva_fec_eva",
+        "tableId": "tbl_eva",
+        "name": "Fecha_Evaluacion",
+        "dataType": "DATE",
+        "options": 12
+      },
+      "c_eva_fec_inm": {
+        "id": "c_eva_fec_inm",
+        "tableId": "tbl_eva",
+        "name": "Fecha_Inminencia",
+        "dataType": "DATE",
+        "options": 8
+      },
+      "c_eva_id": {
+        "id": "c_eva_id",
+        "tableId": "tbl_eva",
+        "name": "Id_Evaluacion",
+        "dataType": "INT",
+        "options": 11
+      },
+      "c_eva_niv": {
+        "id": "c_eva_niv",
+        "tableId": "tbl_eva",
+        "name": "Nivel_Riesgo",
+        "dataType": "NVARCHAR(50)",
+        "options": 12
+      },
+      "c_eva_usr_id": {
+        "id": "c_eva_usr_id",
+        "tableId": "tbl_eva",
+        "name": "Id_Usuario",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_evi_fec": {
+        "id": "c_evi_fec",
+        "tableId": "tbl_evi",
+        "name": "Fecha_Captura",
+        "dataType": "DATETIME2(0)",
+        "options": 8
+      },
+      "c_evi_id": {
+        "id": "c_evi_id",
+        "tableId": "tbl_evi",
+        "name": "Id_Evidencia",
+        "dataType": "INT",
+        "options": 11
+      },
+      "c_evi_inc_id": {
+        "id": "c_evi_inc_id",
+        "tableId": "tbl_evi",
+        "name": "Id_Incidente",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_evi_tip": {
+        "id": "c_evi_tip",
+        "tableId": "tbl_evi",
+        "name": "Tipo_Evidencia",
+        "dataType": "NVARCHAR(100)",
+        "options": 12
+      },
+      "eRYFDmskYO-T0z3G7rMyZ": {
+        "id": "eRYFDmskYO-T0z3G7rMyZ",
+        "tableId": "tbl_evi",
+        "name": "Fecha_Registro_Sistema",
+        "dataType": "DATETIME2(0)",
+        "options": 12
+      },
+      "03h36hmxabwaegsy67w6avxi1": {
+        "id": "03h36hmxabwaegsy67w6avxi1",
+        "tableId": "tbl_inc",
+        "name": "id_Canal",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_inc_def_id": {
+        "id": "c_inc_def_id",
+        "tableId": "tbl_inc",
+        "name": "Id_Defensor",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_inc_des": {
+        "id": "c_inc_des",
+        "tableId": "tbl_inc",
+        "name": "Descripcion",
+        "dataType": "NVARCHAR(1000)",
+        "options": 12
+      },
+      "c_inc_dir_id": {
+        "id": "c_inc_dir_id",
+        "tableId": "tbl_inc",
+        "name": "Id_Ubicacion",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_inc_fec_inc": {
+        "id": "c_inc_fec_inc",
+        "tableId": "tbl_inc",
+        "name": "Fecha_Hora_Incidente",
+        "dataType": "DATETIME2(0)",
+        "options": 12
+      },
+      "c_inc_id": {
+        "id": "c_inc_id",
+        "tableId": "tbl_inc",
+        "name": "Id_Incidente",
+        "dataType": "INT",
+        "options": 11
+      },
+      "c_ia_agr_id": {
+        "id": "c_ia_agr_id",
+        "tableId": "tbl_inc_agr",
+        "name": "Id_Agresor",
+        "dataType": "INT",
+        "options": 10
+      },
+      "c_ia_inc_id": {
+        "id": "c_ia_inc_id",
+        "tableId": "tbl_inc_agr",
+        "name": "Id_Incidente",
+        "dataType": "INT",
+        "options": 10
+      },
+      "c_inst_id": {
+        "id": "c_inst_id",
+        "tableId": "tbl_inst",
+        "name": "Id_Institucion",
+        "dataType": "INT",
+        "options": 11
+      },
+      "c_inst_jur": {
+        "id": "c_inst_jur",
+        "tableId": "tbl_inst",
+        "name": "Jurisdiccion_Sector",
+        "dataType": "NVARCHAR(150)",
+        "options": 12
+      },
+      "c_inst_nom": {
+        "id": "c_inst_nom",
+        "tableId": "tbl_inst",
+        "name": "Nombre_Institucion",
+        "dataType": "NVARCHAR(150)",
+        "options": 12
+      },
+      "c_med_def_id": {
+        "id": "c_med_def_id",
+        "tableId": "tbl_med",
+        "name": "Id_Defensor",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_med_est": {
+        "id": "c_med_est",
+        "tableId": "tbl_med",
+        "name": "Estado_Medida",
+        "dataType": "NVARCHAR(50)",
+        "options": 12
+      },
+      "c_med_fec_ini": {
+        "id": "c_med_fec_ini",
+        "tableId": "tbl_med",
+        "name": "Fecha_Inicio",
+        "dataType": "DATE",
+        "options": 12
+      },
+      "c_med_fec_ven": {
+        "id": "c_med_fec_ven",
+        "tableId": "tbl_med",
+        "name": "Fecha_Vencimiento",
+        "dataType": "DATE",
+        "options": 8
+      },
+      "c_med_id": {
+        "id": "c_med_id",
+        "tableId": "tbl_med",
+        "name": "Id_Medida",
+        "dataType": "INT",
+        "options": 11
+      },
+      "c_med_inst_id": {
+        "id": "c_med_inst_id",
+        "tableId": "tbl_med",
+        "name": "Id_Institucion",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_med_tip": {
+        "id": "c_med_tip",
+        "tableId": "tbl_med",
+        "name": "Tipo_Medida",
+        "dataType": "NVARCHAR(150)",
+        "options": 12
+      },
+      "03h3jy9r9s08l45q7afogur87": {
+        "id": "03h3jy9r9s08l45q7afogur87",
+        "tableId": "tbl_org",
+        "name": "ID_Cnca_Sctor",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_org_id": {
+        "id": "c_org_id",
+        "tableId": "tbl_org",
+        "name": "Id_Organizacion",
+        "dataType": "INT",
+        "options": 11
+      },
+      "c_org_tipo": {
+        "id": "c_org_tipo",
+        "tableId": "tbl_org",
+        "name": "Tipo_Organizacion",
+        "dataType": "NVARCHAR(100)",
+        "options": 12
+      },
+      "c_prov_dpto_id": {
+        "id": "c_prov_dpto_id",
+        "tableId": "tbl_prov",
+        "name": "Id_Departamento",
+        "dataType": "INT",
+        "options": 12
+      },
+      "c_prov_id": {
+        "id": "c_prov_id",
+        "tableId": "tbl_prov",
+        "name": "Id_Provincia",
+        "dataType": "INT",
+        "options": 11
+      },
+      "c_prov_nom": {
+        "id": "c_prov_nom",
+        "tableId": "tbl_prov",
+        "name": "Nombre",
+        "dataType": "NVARCHAR(100)",
+        "options": 12
+      },
+      "c_rol_desc": {
+        "id": "c_rol_desc",
+        "tableId": "tbl_rol",
+        "name": "Descripcion_Permisos",
+        "dataType": "NVARCHAR(500)",
+        "options": 8
+      },
+      "c_rol_id": {
+        "id": "c_rol_id",
+        "tableId": "tbl_rol",
+        "name": "Id_Rol",
+        "dataType": "INT",
+        "options": 11
+      },
+      "c_rol_nom": {
+        "id": "c_rol_nom",
+        "tableId": "tbl_rol",
+        "name": "Nombre_Rol",
+        "dataType": "NVARCHAR(100)",
+        "options": 12
+      },
+      "03h3jm4cchqvp9cp79ijix6ah": {
+        "id": "03h3jm4cchqvp9cp79ijix6ah",
+        "tableId": "tbl_usr",
+        "name": "ID_Estado",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_usr_cor": {
+        "id": "c_usr_cor",
+        "tableId": "tbl_usr",
+        "name": "Correo",
+        "comment": "UNIQUE",
+        "dataType": "NVARCHAR(150)",
+        "options": 12
+      },
+      "c_usr_id": {
+        "id": "c_usr_id",
+        "tableId": "tbl_usr",
+        "name": "Id_Usuario",
+        "dataType": "INT",
+        "options": 11
+      },
+      "c_usr_inst_id": {
+        "id": "c_usr_inst_id",
+        "tableId": "tbl_usr",
+        "name": "Id_Institucion",
+        "dataType": "INT",
+        "options": 8
+      },
+      "c_usr_pas": {
+        "id": "c_usr_pas",
+        "tableId": "tbl_usr",
+        "name": "Contraseña",
+        "dataType": "NVARCHAR(255)",
+        "options": 12
+      },
+      "c_usr_rol_id": {
+        "id": "c_usr_rol_id",
+        "tableId": "tbl_usr",
+        "name": "Id_Rol",
+        "dataType": "INT",
+        "options": 8
+      }
+    },
+    "relationshipEntities": {
+      "03h36hmxabwaegsy67y1c2zxx": {
+        "id": "03h36hmxabwaegsy67y1c2zxx",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h36h8v9n68f7hyyhfi4ur1o",
+          "columnIds": [
+            "03h36hczits9kcj6fyjg9vmg6"
+          ]
+        },
+        "end": {
+          "tableId": "tbl_inc",
+          "columnIds": [
+            "03h36hmxabwaegsy67w6avxi1"
+          ]
+        }
+      },
+      "03h36jmmq379l834z8wzfevom": {
+        "id": "03h36jmmq379l834z8wzfevom",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "tbl_med",
+          "columnIds": [
+            "c_med_id"
+          ]
+        },
+        "end": {
+          "tableId": "03h36j9ij1e75bda2ifp2k2x3",
+          "columnIds": [
+            "03h36jmmq379l834z8ud1monz"
+          ]
+        }
+      },
+      "03h36jruza9giy5m5c85rx67n": {
+        "id": "03h36jruza9giy5m5c85rx67n",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "tbl_usr",
+          "columnIds": [
+            "c_usr_id"
+          ]
+        },
+        "end": {
+          "tableId": "03h36j9ij1e75bda2ifp2k2x3",
+          "columnIds": [
+            "03h36jruza9giy5m5c5lug053"
+          ]
+        }
+      },
+      "03h36ln6vokru741c7wcooe5r": {
+        "id": "03h36ln6vokru741c7wcooe5r",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "tbl_def",
+          "columnIds": [
+            "c_def_id"
+          ]
+        },
+        "end": {
+          "tableId": "03h36l7x7l1gvogzv669qu6je",
+          "columnIds": [
+            "03h36ln6vj34r7f2aj3h6md8k"
+          ]
+        }
+      },
+      "03h36lpxcfkozqukp76kz5480": {
+        "id": "03h36lpxcfkozqukp76kz5480",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "tbl_usr",
+          "columnIds": [
+            "c_usr_id"
+          ]
+        },
+        "end": {
+          "tableId": "03h36l7x7l1gvogzv669qu6je",
+          "columnIds": [
+            "03h36lpxcfkozqukp74qfzm1a"
+          ]
+        }
+      },
+      "03h3jm4cchqvp9cp79jx8mmta": {
+        "id": "03h3jm4cchqvp9cp79jx8mmta",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h3jm0me96ouirryhw9asc1n",
+          "columnIds": [
+            "03h3jm199907pqr417b0p0let"
+          ]
+        },
+        "end": {
+          "tableId": "tbl_usr",
+          "columnIds": [
+            "03h3jm4cchqvp9cp79ijix6ah"
+          ]
+        }
+      },
+      "03h3jml84pw4vm63erhc0m0xf": {
+        "id": "03h3jml84pw4vm63erhc0m0xf",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h3jmh11b46k3hflr8173014",
+          "columnIds": [
+            "03h3jmhon6t2zu5gq3bm1c5hk"
+          ]
+        },
+        "end": {
+          "tableId": "tbl_def",
+          "columnIds": [
+            "03h3jml84pw4vm63erezkx6ie"
+          ]
+        }
+      },
+      "03h3jwh0nrak5j8dycr1xvxos": {
+        "id": "03h3jwh0nrak5j8dycr1xvxos",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "tbl_dir",
+          "columnIds": [
+            "c_dir_id"
+          ]
+        },
+        "end": {
+          "tableId": "03h3jvx1k3633wmicsijp9nx8",
+          "columnIds": [
+            "03h3jwh0nlsr3tjm4aa9hiojl"
+          ]
+        }
+      },
+      "03h3jy9r9s08l45q7aicms5jk": {
+        "id": "03h3jy9r9s08l45q7aicms5jk",
+        "relationshipType": 16,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h3jvx1k3633wmicsijp9nx8",
+          "columnIds": [
+            "03h3jvxoh7paavcnq390g1lts"
+          ]
+        },
+        "end": {
+          "tableId": "tbl_org",
+          "columnIds": [
+            "03h3jy9r9s08l45q7afogur87"
+          ]
+        }
+      },
+      "rel_agr_ia": {
+        "id": "rel_agr_ia",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "tbl_agr",
+          "columnIds": [
+            "c_agr_id"
+          ]
+        },
+        "end": {
+          "tableId": "tbl_inc_agr",
+          "columnIds": [
+            "c_ia_agr_id"
+          ]
+        }
+      },
+      "rel_def_eva": {
+        "id": "rel_def_eva",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "tbl_def",
+          "columnIds": [
+            "c_def_id"
+          ]
+        },
+        "end": {
+          "tableId": "tbl_eva",
+          "columnIds": [
+            "c_eva_def_id"
+          ]
+        }
+      },
+      "rel_def_inc": {
+        "id": "rel_def_inc",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "tbl_def",
+          "columnIds": [
+            "c_def_id"
+          ]
+        },
+        "end": {
+          "tableId": "tbl_inc",
+          "columnIds": [
+            "c_inc_def_id"
+          ]
+        }
+      },
+      "rel_def_med": {
+        "id": "rel_def_med",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "tbl_def",
+          "columnIds": [
+            "c_def_id"
+          ]
+        },
+        "end": {
+          "tableId": "tbl_med",
+          "columnIds": [
+            "c_med_def_id"
+          ]
+        }
+      },
+      "rel_dir_inc": {
+        "id": "rel_dir_inc",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "tbl_dir",
+          "columnIds": [
+            "c_dir_id"
+          ]
+        },
+        "end": {
+          "tableId": "tbl_inc",
+          "columnIds": [
+            "c_inc_dir_id"
+          ]
+        }
+      },
+      "rel_dist_dir": {
+        "id": "rel_dist_dir",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "tbl_dist",
+          "columnIds": [
+            "c_dist_id"
+          ]
+        },
+        "end": {
+          "tableId": "tbl_dir",
+          "columnIds": [
+            "c_dir_dist_id"
+          ]
+        }
+      },
+      "rel_dpto_prov": {
+        "id": "rel_dpto_prov",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "tbl_dpto",
+          "columnIds": [
+            "c_dpto_id"
+          ]
+        },
+        "end": {
+          "tableId": "tbl_prov",
+          "columnIds": [
+            "c_prov_dpto_id"
+          ]
+        }
+      },
+      "rel_inc_evi": {
+        "id": "rel_inc_evi",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "tbl_inc",
+          "columnIds": [
+            "c_inc_id"
+          ]
+        },
+        "end": {
+          "tableId": "tbl_evi",
+          "columnIds": [
+            "c_evi_inc_id"
+          ]
+        }
+      },
+      "rel_inc_ia": {
+        "id": "rel_inc_ia",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "tbl_inc",
+          "columnIds": [
+            "c_inc_id"
+          ]
+        },
+        "end": {
+          "tableId": "tbl_inc_agr",
+          "columnIds": [
+            "c_ia_inc_id"
+          ]
+        }
+      },
+      "rel_inst_med": {
+        "id": "rel_inst_med",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "tbl_inst",
+          "columnIds": [
+            "c_inst_id"
+          ]
+        },
+        "end": {
+          "tableId": "tbl_med",
+          "columnIds": [
+            "c_med_inst_id"
+          ]
+        }
+      },
+      "rel_inst_usr": {
+        "id": "rel_inst_usr",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "tbl_inst",
+          "columnIds": [
+            "c_inst_id"
+          ]
+        },
+        "end": {
+          "tableId": "tbl_usr",
+          "columnIds": [
+            "c_usr_inst_id"
+          ]
+        }
+      },
+      "rel_med_bit": {
+        "id": "rel_med_bit",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "tbl_med",
+          "columnIds": [
+            "c_med_id"
+          ]
+        },
+        "end": {
+          "tableId": "tbl_bit",
+          "columnIds": [
+            "c_bit_med_id"
+          ]
+        }
+      },
+      "rel_org_def": {
+        "id": "rel_org_def",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "tbl_org",
+          "columnIds": [
+            "c_org_id"
+          ]
+        },
+        "end": {
+          "tableId": "tbl_def",
+          "columnIds": [
+            "c_def_org_id"
+          ]
+        }
+      },
+      "rel_prov_dist": {
+        "id": "rel_prov_dist",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "tbl_prov",
+          "columnIds": [
+            "c_prov_id"
+          ]
+        },
+        "end": {
+          "tableId": "tbl_dist",
+          "columnIds": [
+            "c_dist_prov_id"
+          ]
+        }
+      },
+      "rel_rol_usr": {
+        "id": "rel_rol_usr",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "tbl_rol",
+          "columnIds": [
+            "c_rol_id"
+          ]
+        },
+        "end": {
+          "tableId": "tbl_usr",
+          "columnIds": [
+            "c_usr_rol_id"
+          ]
+        }
+      },
+      "rel_usr_aud": {
+        "id": "rel_usr_aud",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "tbl_usr",
+          "columnIds": [
+            "c_usr_id"
+          ]
+        },
+        "end": {
+          "tableId": "tbl_aud",
+          "columnIds": [
+            "c_aud_usr_id"
+          ]
+        }
+      },
+      "rel_usr_bit": {
+        "id": "rel_usr_bit",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "tbl_usr",
+          "columnIds": [
+            "c_usr_id"
+          ]
+        },
+        "end": {
+          "tableId": "tbl_bit",
+          "columnIds": [
+            "c_bit_usr_id"
+          ]
+        }
+      },
+      "rel_usr_eva": {
+        "id": "rel_usr_eva",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "tbl_usr",
+          "columnIds": [
+            "c_usr_id"
+          ]
+        },
+        "end": {
+          "tableId": "tbl_eva",
+          "columnIds": [
+            "c_eva_usr_id"
+          ]
+        }
+      }
+    }
+  }
+}

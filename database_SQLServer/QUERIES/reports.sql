@@ -150,10 +150,11 @@ FROM     Usuario AS u
 ORDER BY i.Nombre_Institucion, r.Nombre_Rol;
 
 -- Consulta 8: Mostrar la cantidad de evidencias registradas por tipo y calcular el tiempo promedio en horas entre su captura y registro en SIPRODA. 
-SELECT   e.Tipo_Evidencia,
-         COUNT(*) AS Total_Evidencias,
-         AVG(DATEDIFF(HOUR, e.Fecha_Captura, e.Fecha_Registro_Sistema) * 1.0) AS Promedio_Horas
-FROM     Evidencia AS e
+SELECT
+    e.Tipo_Evidencia,
+    COUNT(*) AS Total_Evidencias,
+    ROUND(AVG(DATEDIFF(MINUTE, e.Fecha_Captura, e.Fecha_Registro_Sistema) / 60.0), 2) AS Promedio_Horas
+FROM Evidencia AS e
 GROUP BY e.Tipo_Evidencia
 ORDER BY Promedio_Horas DESC;
 

@@ -150,11 +150,10 @@ FROM     Usuario AS u
 ORDER BY i.Nombre_Institucion, r.Nombre_Rol;
 
 -- Consulta 8: Mostrar la cantidad de evidencias registradas por tipo y calcular el tiempo promedio en horas entre su captura y registro en SIPRODA. 
-SELECT
-    e.Tipo_Evidencia,
-    COUNT(*) AS Total_Evidencias,
-    ROUND(AVG(DATEDIFF(MINUTE, e.Fecha_Captura, e.Fecha_Registro_Sistema) / 60.0), 2) AS Promedio_Horas
-FROM Evidencia AS e
+SELECT   e.Tipo_Evidencia,
+         COUNT(*) AS Total_Evidencias,
+         ROUND(AVG(DATEDIFF(MINUTE, e.Fecha_Captura, e.Fecha_Registro_Sistema) / 60.0), 2) AS Promedio_Horas
+FROM     Evidencia AS e
 GROUP BY e.Tipo_Evidencia
 ORDER BY Promedio_Horas DESC;
 
@@ -203,3 +202,78 @@ FROM   fn_DefensoresEvaluados(5);
 -- Consulta 15: Reporte de bitacoras dentro de un rango de fechas
 SELECT *
 FROM   fn_BitacorasConMedidasYDefensores('2025-01-01', GETDATE());
+
+-- Consulta 16: Alertas de proteccion pendientes de envio
+SELECT   na.id_Notificacion,
+         na.Tipo_Alerta,
+         na.Fecha_Envio,
+         DATEDIFF(DAY, na.Fecha_Envio, GETDATE()) AS Dias_Sin_Confirmar,
+         CONCAT(d.Nombre, ' ', d.Ape_Pat, ' ', d.Ape_Mat) AS Defensor_Beneficiario,
+         mp.Tipo_Medida,
+         mp.Estado_Medida,
+         inst.Nombre_Institucion AS Institucion_Responsable,
+         u.Correo AS Usuario_Emisor,
+         r.Nombre_Rol AS Rol_Emisor
+FROM     NotificacionAlerta AS na
+         INNER JOIN
+         MedidaProteccion AS mp
+         ON na.Id_Medida = mp.Id_Medida
+         INNER JOIN
+         Defensor AS d
+         ON mp.Id_Defensor = d.Id_Defensor
+         INNER JOIN
+         Institucion AS inst
+         ON mp.Id_Institucion = inst.Id_Institucion
+         INNER JOIN
+         Usuario AS u
+         ON na.Id_Usuario = u.Id_Usuario
+         INNER JOIN
+         Rol AS r
+         ON u.Id_Rol = r.Id_Rol
+WHERE    na.Estado_Envio = 'PE'
+ORDER BY Dias_Sin_Confirmar DESC;
+
+-- Consulta 17: Defensores con riesgo alto o critico sin cobertura efectiva y plazo de inminencia
+SELECT   d.Id_Defensor,
+         CONCAT(d.Nombre, ' ', d.Ape_Pat, ' ', d.Ape_Mat) AS Defensor,
+         er.Nivel_Riesgo,
+         er.Fecha_Evaluacion,
+         er.Fecha_Inminencia,
+         DATEDIFF(DAY, CAST (GETDATE() AS DATE), er.Fecha_Inminencia) AS Dias_Para_Inminencia,
+         ISNULL(mp.Estado_Medida, N'Sin medida asignada') AS Estado_Medida_Actual,
+         CASE WHEN er.Fecha_Inminencia < CAST (GETDATE() AS DATE) THEN N'PLAZO VENCIDO' ELSE N'DENTRO DEL PLAZO' END AS Situacion
+FROM     EvaluacionRiesgo AS er
+         INNER JOIN
+         Defensor AS d
+         ON er.Id_Defensor = d.Id_Defensor
+         LEFT OUTER JOIN
+         MedidaProteccion AS mp
+         ON mp.Id_Defensor = d.Id_Defensor
+WHERE    er.Nivel_Riesgo IN (N'Alto', N'Crítico')
+         AND NOT EXISTS (SELECT 1
+                         FROM   MedidaProteccion AS m2
+                         WHERE  m2.Id_Defensor = d.Id_Defensor
+                                AND m2.Estado_Medida IN (N'Ejecutada', N'Formalizada'))
+ORDER BY er.Fecha_Inminencia ASC;
+
+-- Consulta 18: Brecha de cobertura de proteccion segun lengua originaria
+WITH     ResumenDefensor
+AS       (SELECT d.Id_Defensor,
+                 d.Lengua_Originaria,
+                 (SELECT COUNT(*)
+                  FROM   Incidente AS i
+                  WHERE  i.Id_Defensor = d.Id_Defensor) AS Incidentes,
+                 (SELECT COUNT(*)
+                  FROM   MedidaProteccion AS mp
+                  WHERE  mp.Id_Defensor = d.Id_Defensor
+                         AND mp.Estado_Medida = N'Ejecutada') AS Medidas_Ejecutadas
+          FROM   Defensor AS d)
+SELECT   Lengua_Originaria,
+         COUNT(*) AS Total_Defensores,
+         SUM(Incidentes) AS Total_Incidentes,
+         SUM(CASE WHEN Medidas_Ejecutadas > 0 THEN 1 ELSE 0 END) AS Defensores_Con_Medida_Ejecutada,
+         CAST (100.0 * SUM(CASE WHEN Medidas_Ejecutadas > 0 THEN 1 ELSE 0 END) / COUNT(*) AS DECIMAL (5, 2)) AS Porcentaje_Cobertura,
+         RANK() OVER (ORDER BY SUM(Incidentes) DESC) AS Ranking_Incidencia
+FROM     ResumenDefensor
+GROUP BY Lengua_Originaria
+ORDER BY Ranking_Incidencia, Porcentaje_Cobertura ASC;

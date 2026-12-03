@@ -5,7 +5,7 @@ RETURNS TABLE
 AS
 RETURN 
        (SELECT d.Id_Defensor,
-               CONCAT(d.Nombre + ' ' + d.Ape_Pat + ' ' + d.Ape_Mat) AS [Nombre y Apellidos del Defensor],
+               CONCAT(d.Nombre, ' ', d.Ape_Pat, ' ', d.Ape_Mat) AS [Nombre y Apellidos del Defensor],
                o.Tipo_Organizacion AS [Organizacion],
                i.Fecha_Hora_Incidente,
                i.Descripcion AS [Descripcion del incidente],
@@ -47,7 +47,7 @@ RETURN
        (SELECT u.Id_Usuario,
                u.Correo,
                d.Id_Defensor,
-               CONCAT(d.Nombre + ' ' + d.Ape_Pat + ' ' + d.Ape_Mat) AS [Nombre y Apellidos del Defensor],
+               CONCAT(d.Nombre, ' ', d.Ape_Pat, ' ', d.Ape_Mat) AS [Nombre y Apellidos del Defensor],
                er.Nivel_Riesgo,
                er.Fecha_Evaluacion
         FROM   Usuario AS u
@@ -70,7 +70,7 @@ RETURN
                b.Observaciones,
                mp.Tipo_Medida,
                mp.Estado_Medida,
-               CONCAT(d.Nombre + ' ' + d.Ape_Pat + ' ' + d.Ape_Mat) AS [Nombre y Apellidos del Defensor]
+               CONCAT(d.Nombre, ' ', d.Ape_Pat, ' ', d.Ape_Mat) AS [Nombre y Apellidos del Defensor]
         FROM   Bitacora AS b
                INNER JOIN
                MedidaProteccion AS mp
